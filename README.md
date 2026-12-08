@@ -9,12 +9,12 @@
 - 🧠 Atuo com arquitetura de software/dados no geral, mas com foco maior em **engenharia de dados**
 - 🤖 **Desenvolvimento com IA & construção de agentes** — RAG, harness engineering e agentes, principalmente com **Claude Code**
 - 🛠️ No dia a dia: Python, Docker, CI/CD, DuckDB, pandas, polars, Prefect, MariaDB, Node, React, Power BI, Authentik
-- 🌐 Portfólio completo: [gian-pedro-rodrigues.workers.dev](https://portifolio.gian-pedro-rodrigues.workers.dev/)
+- 🌐 Portfólio completo: [gianse.github.io](https://gianse.github.io/)
 - 📫 Contato: gianpedrodev@gmail.com
 
 <p align="center">
   <a href="https://www.linkedin.com/in/gian-pedro-rodrigues-330397163/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="https://portifolio.gian-pedro-rodrigues.workers.dev/" target="_blank"><img src="https://img.shields.io/badge/Portf%C3%B3lio-0B0B0B?style=for-the-badge&logo=cloudflare&logoColor=white" /></a>
+  <a href="https://gianse.github.io/" target="_blank"><img src="https://img.shields.io/badge/Portf%C3%B3lio-0B0B0B?style=for-the-badge&logo=githubpages&logoColor=white" /></a>
   <a href="https://www.instagram.com/gianflw/" target="_blank"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
   <a href="mailto:gianpedrodev@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
   <a href="https://www.beecrowd.com.br/judge/pt/profile/725043" target="_blank"><img height="28em" src="https://beecrowd.io/wp-content/uploads/2021/08/beecrowd__roxoHorClean-small-PNG-1.png" /></a>
